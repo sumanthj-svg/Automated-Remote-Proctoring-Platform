@@ -1,1 +1,0 @@
-# Automated-Remote-Proctoring-Platform
